@@ -45,5 +45,9 @@ This project explores:
 - The United States contributes the most content.
 - Content growth accelerated significantly after 2015.
 
+## Dashboard Preview
+
+![Netflix Dashboard](dashboard_screenshot.png)
+
 ## 👨‍💻 Author
 Hemanth Polasu
